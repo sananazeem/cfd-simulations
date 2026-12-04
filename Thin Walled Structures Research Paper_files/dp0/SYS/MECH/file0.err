@@ -1,0 +1,208 @@
+/COM,ANSYS RELEASE 2024 R1           BUILD 24.1      UP20231106       14:09:03
+
+ *** WARNING ***                         CP =       0.859   TIME= 14:09:04
+ Element shape checking is currently inactive.  Issue SHPP,ON or         
+ SHPP,WARN to reactivate, if desired.                                    
+
+ *** WARNING ***                         CP =       0.859   TIME= 14:09:04
+ Section ID set 5 (and possibly others), with only 1 layer and 3         
+ integration points, is associated with material plasticity.  The        
+ number of integration points will be changed to 5 for improved          
+ accuracy.                                                               
+
+ *** WARNING ***                         CP =       3.891   TIME= 14:09:07
+ A reference moment value times the tolerance is used by the             
+ Newton-Raphson method for checking convergence.  The calculated         
+ reference MOMENT CONVERGENCE VALUE = 5424320.32 is less than a          
+ threshold.  This threshold is internally calculated.  You can           
+ overwrite it by specifying MINREF on the CNVTOL command.  Check         
+ results carefully.                                                      
+
+ *** WARNING ***                         CP =      28.188   TIME= 14:09:33
+ Accumulated equivalent plastic strain value outside of bounds of        
+ defined multilinear hardening table(s) for 9022 element integration     
+ points at load step 1, substep 3, equilibrium iteration 2.  Consider    
+ defining more table points to cover range of behavior.                  
+
+ *** WARNING ***                         CP =      30.672   TIME= 14:09:35
+ Accumulated equivalent plastic strain value outside of bounds of        
+ defined multilinear hardening table(s) for 12371 element integration    
+ points at load step 1, substep 3, equilibrium iteration 3.  Consider    
+ defining more table points to cover range of behavior.                  
+
+ *** WARNING ***                         CP =      33.750   TIME= 14:09:38
+ Accumulated equivalent plastic strain value outside of bounds of        
+ defined multilinear hardening table(s) for 9331 element integration     
+ points at load step 1, substep 3, equilibrium iteration 4.  Consider    
+ defining more table points to cover range of behavior.                  
+
+ *** ERROR ***                           CP =      34.219   TIME= 14:09:39
+ Element 662 has excessive distortion.                                   
+
+ *** WARNING ***                         CP =      34.812   TIME= 14:09:39
+ Accumulated equivalent plastic strain value outside of bounds of        
+ defined multilinear hardening table(s) for 483 element integration      
+ points at load step 1, substep 3, equilibrium iteration 1.  Consider    
+ defining more table points to cover range of behavior.                  
+
+ *** WARNING ***                         CP =      48.406   TIME= 14:09:54
+ Accumulated equivalent plastic strain value outside of bounds of        
+ defined multilinear hardening table(s) for 124 element integration      
+ points at load step 1, substep 5, equilibrium iteration 2.  Consider    
+ defining more table points to cover range of behavior.                  
+
+ *** WARNING ***                         CP =      50.797   TIME= 14:09:56
+ Accumulated equivalent plastic strain value outside of bounds of        
+ defined multilinear hardening table(s) for 1256 element integration     
+ points at load step 1, substep 5, equilibrium iteration 3.  Consider    
+ defining more table points to cover range of behavior.                  
+
+ *** WARNING ***                         CP =      53.094   TIME= 14:09:59
+ Accumulated equivalent plastic strain value outside of bounds of        
+ defined multilinear hardening table(s) for 1034 element integration     
+ points at load step 1, substep 5, equilibrium iteration 4.  Consider    
+ defining more table points to cover range of behavior.                  
+
+ *** WARNING ***                         CP =      55.781   TIME= 14:10:01
+ Accumulated equivalent plastic strain value outside of bounds of        
+ defined multilinear hardening table(s) for 480 element integration      
+ points at load step 1, substep 5, equilibrium iteration 5.  Consider    
+ defining more table points to cover range of behavior.                  
+
+ *** WARNING ***                         CP =      57.953   TIME= 14:10:04
+ Accumulated equivalent plastic strain value outside of bounds of        
+ defined multilinear hardening table(s) for 656 element integration      
+ points at load step 1, substep 5, equilibrium iteration 6.  Consider    
+ defining more table points to cover range of behavior.                  
+
+ *** WARNING ***                         CP =      59.844   TIME= 14:10:05
+ Accumulated equivalent plastic strain value outside of bounds of        
+ defined multilinear hardening table(s) for 294 element integration      
+ points at load step 1, substep 5, equilibrium iteration 7.  Consider    
+ defining more table points to cover range of behavior.                  
+
+ *** WARNING ***                         CP =      61.234   TIME= 14:10:07
+ Accumulated equivalent plastic strain value outside of bounds of        
+ defined multilinear hardening table(s) for 842 element integration      
+ points at load step 1, substep 5, equilibrium iteration 8.  Consider    
+ defining more table points to cover range of behavior.                  
+
+ *** ERROR ***                           CP =      61.969   TIME= 14:10:08
+ Element 1196 has excessive distortion.                                  
+
+ *** WARNING ***                         CP =      62.625   TIME= 14:10:08
+ Accumulated equivalent plastic strain value outside of bounds of        
+ defined multilinear hardening table(s) for 879 element integration      
+ points at load step 1, substep 5, equilibrium iteration 1.  Consider    
+ defining more table points to cover range of behavior.                  
+
+ *** WARNING ***                         CP =      90.609   TIME= 14:10:37
+ Accumulated equivalent plastic strain value outside of bounds of        
+ defined multilinear hardening table(s) for 1437 element integration     
+ points at load step 1, substep 10, equilibrium iteration 3.  Consider   
+ defining more table points to cover range of behavior.                  
+
+ *** WARNING ***                         CP =      92.641   TIME= 14:10:39
+ Accumulated equivalent plastic strain value outside of bounds of        
+ defined multilinear hardening table(s) for 12152 element integration    
+ points at load step 1, substep 10, equilibrium iteration 4.  Consider   
+ defining more table points to cover range of behavior.                  
+
+ *** WARNING ***                         CP =      94.625   TIME= 14:10:41
+ Accumulated equivalent plastic strain value outside of bounds of        
+ defined multilinear hardening table(s) for 2359 element integration     
+ points at load step 1, substep 10, equilibrium iteration 5.  Consider   
+ defining more table points to cover range of behavior.                  
+
+ *** ERROR ***                           CP =      95.625   TIME= 14:10:43
+ Element 3237 has excessive distortion.                                  
+
+ *** WARNING ***                         CP =      96.469   TIME= 14:10:44
+ Accumulated equivalent plastic strain value outside of bounds of        
+ defined multilinear hardening table(s) for 191 element integration      
+ points at load step 1, substep 10, equilibrium iteration 1.  Consider   
+ defining more table points to cover range of behavior.                  
+
+ *** WARNING ***                         CP =     121.312   TIME= 14:11:09
+ Accumulated equivalent plastic strain value outside of bounds of        
+ defined multilinear hardening table(s) for 1813 element integration     
+ points at load step 1, substep 14, equilibrium iteration 3.  Consider   
+ defining more table points to cover range of behavior.                  
+
+ *** WARNING ***                         CP =     123.203   TIME= 14:11:11
+ Accumulated equivalent plastic strain value outside of bounds of        
+ defined multilinear hardening table(s) for 137 element integration      
+ points at load step 1, substep 14, equilibrium iteration 4.  Consider   
+ defining more table points to cover range of behavior.                  
+
+ *** WARNING ***                         CP =     125.422   TIME= 14:11:13
+ Accumulated equivalent plastic strain value outside of bounds of        
+ defined multilinear hardening table(s) for 112 element integration      
+ points at load step 1, substep 14, equilibrium iteration 5.  Consider   
+ defining more table points to cover range of behavior.                  
+
+ *** WARNING ***                         CP =     128.516   TIME= 14:11:16
+ Accumulated equivalent plastic strain value outside of bounds of        
+ defined multilinear hardening table(s) for 378 element integration      
+ points at load step 1, substep 14, equilibrium iteration 6.  Consider   
+ defining more table points to cover range of behavior.                  
+
+ *** WARNING ***                         CP =     129.969   TIME= 14:11:18
+ Accumulated equivalent plastic strain value outside of bounds of        
+ defined multilinear hardening table(s) for 40 element integration       
+ points at load step 1, substep 14, equilibrium iteration 7.  Consider   
+ defining more table points to cover range of behavior.                  
+
+ *** WARNING ***                         CP =     132.094   TIME= 14:11:20
+ Accumulated equivalent plastic strain value outside of bounds of        
+ defined multilinear hardening table(s) for 76 element integration       
+ points at load step 1, substep 14, equilibrium iteration 8.  Consider   
+ defining more table points to cover range of behavior.                  
+
+ *** WARNING ***                         CP =     134.484   TIME= 14:11:23
+ Accumulated equivalent plastic strain value outside of bounds of        
+ defined multilinear hardening table(s) for 115 element integration      
+ points at load step 1, substep 14, equilibrium iteration 9.  Consider   
+ defining more table points to cover range of behavior.                  
+
+ *** WARNING ***                         CP =     136.625   TIME= 14:11:25
+ Accumulated equivalent plastic strain value outside of bounds of        
+ defined multilinear hardening table(s) for 160 element integration      
+ points at load step 1, substep 14, equilibrium iteration 10.  Consider  
+ defining more table points to cover range of behavior.                  
+
+ *** WARNING ***                         CP =     155.547   TIME= 14:11:44
+ Accumulated equivalent plastic strain value outside of bounds of        
+ defined multilinear hardening table(s) for 57 element integration       
+ points at load step 1, substep 17, equilibrium iteration 3.  Consider   
+ defining more table points to cover range of behavior.                  
+
+ *** WARNING ***                         CP =     157.375   TIME= 14:11:46
+ Accumulated equivalent plastic strain value outside of bounds of        
+ defined multilinear hardening table(s) for 144 element integration      
+ points at load step 1, substep 17, equilibrium iteration 4.  Consider   
+ defining more table points to cover range of behavior.                  
+
+ *** WARNING ***                         CP =     163.375   TIME= 14:11:52
+ Accumulated equivalent plastic strain value outside of bounds of        
+ defined multilinear hardening table(s) for 10 element integration       
+ points at load step 1, substep 17, equilibrium iteration 7.  Consider   
+ defining more table points to cover range of behavior.                  
+
+ *** WARNING ***                         CP =     166.328   TIME= 14:11:55
+ Accumulated equivalent plastic strain value outside of bounds of        
+ defined multilinear hardening table(s) for 30 element integration       
+ points at load step 1, substep 17, equilibrium iteration 8.  Consider   
+ defining more table points to cover range of behavior.                  
+
+ *** WARNING ***                         CP =     167.844   TIME= 14:11:57
+ Accumulated equivalent plastic strain value outside of bounds of        
+ defined multilinear hardening table(s) for 40 element integration       
+ points at load step 1, substep 17, equilibrium iteration 9.  Consider   
+ defining more table points to cover range of behavior.                  
+
+ *** WARNING ***                         CP =     169.547   TIME= 14:11:59
+ Accumulated equivalent plastic strain value outside of bounds of        
+ defined multilinear hardening table(s) for 40 element integration       
+ points at load step 1, substep 17, equilibrium iteration 10.  Consider  
+ defining more table points to cover range of behavior.                  

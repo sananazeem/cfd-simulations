@@ -1,0 +1,121 @@
+# encoding: utf-8
+# 2024 R1
+SetScriptVersion(Version="24.1.144")
+ImportFile(FilePath="D:/Mechanical Engineering/CFA_Load.agdb")
+template1 = GetTemplate(
+    TemplateName="Static Structural",
+    Solver="ANSYS")
+system1 = GetSystem(Name="Geometry")
+geometryComponent1 = system1.GetComponent(Name="Geometry")
+system2 = template1.CreateSystem(
+    ComponentsToShare=[geometryComponent1],
+    Position="Right",
+    RelativeTo=system1)
+modelComponent1 = system2.GetComponent(Name="Model")
+modelComponent1.Refresh()
+model1 = system2.GetContainer(ComponentName="Model")
+model1.Edit()
+favorites1 = EngData.LoadFavoriteItems()
+engineeringData1 = system2.GetContainer(ComponentName="Engineering Data")
+matl1 = engineeringData1.CreateMaterial(Name="Aluminum Alloy Table 1")
+matlProp1 = matl1.CreateProperty(
+    Name="Elasticity",
+    Behavior="Isotropic",
+    Qualifiers={"Definition": "", "Behavior": "Isotropic"})
+matlProp2 = matl1.CreateProperty(
+    Name="Density",
+    Qualifiers={"Definition": "", "Behavior": ""})
+matlProp1.SetData(
+    Index=-1,
+    Variables=["Poisson's Ratio"],
+    Values=[["0.33"]])
+matlProp2.SetData(
+    Index=-1,
+    Variables=["Density"],
+    Values=[["2680 [kg m^-3]"]])
+matlProp1.SetData(
+    Variables=["Young's Modulus"],
+    Values=[["66642 [Pa]"]])
+matlProp1.SetData(
+    Variables=["Young's Modulus"],
+    Values=[["66642000000 [Pa]"]])
+matlProp3 = matl1.CreateProperty(
+    Name="Isotropic Hardening",
+    Definition="Multilinear",
+    Qualifiers={"Definition": "Multilinear", "Behavior": ""})
+matlProp3.SetData(
+    SheetName="Isotropic Hardening",
+    SheetQualifiers={"Definition": "Multilinear", "Behavior": ""},
+    Index=-1,
+    Variables=["Plastic Strain"],
+    Values=[["0 [m m^-1]"]])
+matlProp3.SetData(
+    SheetName="Isotropic Hardening",
+    SheetQualifiers={"Definition": "Multilinear", "Behavior": ""},
+    Variables=["Stress"],
+    Values=[["150500000 [Pa]"]])
+matlProp3.SetData(
+    SheetName="Isotropic Hardening",
+    SheetQualifiers={"Definition": "Multilinear", "Behavior": ""},
+    Index=-1,
+    Variables=["Temperature", "Stress"],
+    Values=[["7.8886090522101181E-31 [C]"], ["180000000 [Pa]"]])
+matlProp3.SetData(
+    SheetName="Isotropic Hardening",
+    SheetQualifiers={"Definition": "Multilinear", "Behavior": ""},
+    Index=1,
+    Variables=["Plastic Strain"],
+    Values=[["0 [m m^-1]"]])
+matlProp3.SetData(
+    SheetName="Isotropic Hardening",
+    SheetQualifiers={"Definition": "Multilinear", "Behavior": ""},
+    Index=1,
+    Variables=["Plastic Strain"],
+    Values=[["0.015 [m m^-1]"]])
+matlProp3.SetData(
+    SheetName="Isotropic Hardening",
+    SheetQualifiers={"Definition": "Multilinear", "Behavior": ""},
+    Index=-1,
+    Variables=["Temperature", "Plastic Strain"],
+    Values=[["7.8886090522101181E-31 [C]"], ["0.05 [m m^-1]"]])
+matlProp3.SetData(
+    SheetName="Isotropic Hardening",
+    SheetQualifiers={"Definition": "Multilinear", "Behavior": ""},
+    Index=2,
+    Variables=["Stress"],
+    Values=[["205600000 [Pa]"]])
+model1.Exit()
+modelComponent1.Refresh()
+model1.Edit()
+model1.Exit()
+matlProp4 = matl1.CreateProperty(
+    Name="Tensile Yield Strength",
+    Qualifiers={"Definition": "", "Behavior": ""})
+matlProp4.Delete()
+modelComponent1.Refresh()
+model1.Edit()
+template2 = GetTemplate(
+    TemplateName="Linear Buckling",
+    Solver="ANSYS")
+engineeringDataComponent1 = system2.GetComponent(Name="Engineering Data")
+geometryComponent2 = system2.GetComponent(Name="Geometry")
+system3 = template2.CreateSystem(
+    ComponentsToShare=[engineeringDataComponent1, geometryComponent2, modelComponent1],
+    Position="Right",
+    RelativeTo=system2)
+Save(Overwrite=True)
+engineeringDataComponent2 = system3.GetComponent(Name="Engineering Data")
+geometryComponent3 = system3.GetComponent(Name="Geometry")
+modelComponent2 = system3.GetComponent(Name="Model")
+system4 = template1.CreateSystem(
+    ComponentsToShare=[engineeringDataComponent2, geometryComponent3, modelComponent2],
+    Position="Right",
+    RelativeTo=system3)
+engineeringDataComponent3 = system4.GetComponent(Name="Engineering Data")
+geometryComponent4 = system4.GetComponent(Name="Geometry")
+modelComponent3 = system4.GetComponent(Name="Model")
+system5 = template2.CreateSystem(
+    ComponentsToShare=[engineeringDataComponent3, geometryComponent4, modelComponent3],
+    Position="Right",
+    RelativeTo=system4)
+Save(Overwrite=True)
